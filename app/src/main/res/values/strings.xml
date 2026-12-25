@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FitCast</string>
+    <string name="widget_name">FitCast Daily Look</string>
+    <string name="widget_description">Full-bleed AI outfit portrait matched to today\'s weather.</string>
+    <string name="widget_loading">Updating look…</string>
+    <string name="widget_default_title">Tap to style today</string>
+    <string name="widget_refresh_cd">Refresh daily outfit</string>
+</resources>

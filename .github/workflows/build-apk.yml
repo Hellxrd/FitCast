@@ -34,7 +34,7 @@ jobs:
           gradle-version: '8.8'
 
       - name: Run Unit Tests & Assemble Debug APK
-        run: ./gradlew testDebugUnitTest assembleDebug --no-daemon --stacktrace
+        run: gradle testDebugUnitTest assembleDebug --no-daemon --stacktrace
 
       - name: Upload Unit Test Report
         if: always()
